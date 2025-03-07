@@ -1,0 +1,169 @@
+/* Box Model Hack */
+* {
+  box-sizing: border-box;
+}
+
+/* Clear fix hack */
+.clearfix:after {
+  content: ".";
+  display: block;
+  clear: both;
+  visibility: hidden;
+  line-height: 0;
+  height: 0;
+}
+
+.clear {
+	clear: both;
+}
+
+/******************************************
+/* BASE STYLES
+/*******************************************/
+
+body {
+  background-image: url('../img/coinz.jpeg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: white;
+  min-height: 100%;
+  text-align: center;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  padding: 0px 5%;
+}
+
+ol {
+  list-style-type: none;
+  padding: 0;
+}
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
+
+h1 {
+  text-align: center;
+  font-size: 3em;
+  margin-bottom: 0;
+}
+
+.slot h3 {
+  font-size: 2em;
+}
+
+.tiny {
+  font-size: 0.8em;
+}
+
+.money {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.win {
+  padding: 10px;
+  margin: 10px;
+}
+
+.imagez img {
+  width: 50px;
+}
+
+.reel {
+  padding: 20px;
+  border-radius: 50px;
+  background-color: rgba(0, 128, 0, 0.6);
+}
+
+.reel img {
+  width: 100px;
+}
+
+.hide {
+  display: none;
+}
+
+button {
+  background-color: yellow;
+  color: black;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+  font-size: 2em;
+  margin: 10px;
+}
+
+button#one {
+  background-color: green;
+  color: white;
+}
+
+button#five {
+  background-color: red;
+  color: white;
+}
+
+button.manual {
+  border-radius: 30px;
+  background-color: blue;
+  color: white;
+}
+
+
+button#ten {
+  background-color: gold;
+  color: black;
+}
+
+button#load {
+  background-color: green;
+  color: white;
+}
+
+button#spin {
+  background-color: red;
+  color: white;
+  padding: 20px 40px;
+  border-radius: 50px;
+}
+
+/* cursor:grab; */
+.slot {
+  padding: 0px 20px;
+}
+
+.help {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  flex-wrap: wrap;
+}
+
+
+@media screen and (max-width: 800px) {
+  .imagez img {
+    width: 40px;
+  }
+}
+
+@media screen and (max-width: 400px) {
+  .imagez img {
+    width: 30px;
+  }
+
+  .reel img {
+    width: 75px;
+  }
+
+  .header {
+    order: 1;
+  }
+  /* Make the bet show up first on small screens hehe */
+}

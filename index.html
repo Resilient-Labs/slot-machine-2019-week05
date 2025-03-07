@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+  	<meta charset="utf-8">
+  	<meta name="description" content="Your description goes here">
+  	<meta name="keywords" content="one, two, three">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		
+		<title>SLOTS!!!</title>
+
+		<link rel="stylesheet" href="css/normalize.css">
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<h1>SLOTS!!!</h1>
+		<main>
+			<section class="header">
+				<section class="help">
+					<button class="manual">?</button>
+					<div class="hide">
+						<ol>
+							<li>Click on load to add money to your slot machine</li>
+							<li>Click on $1, $5 or $10 to place the following bets</li>
+							<li>Your win is multiplied by your bet, invest your entire balance (NFA)</li>
+							<li>Click on spin to take your chances</li>
+							<li>WIN!!!</li>
+						</ol>
+						<p class="tiny">
+							We are not liable for any loss, addiction to this game or bankruptcy caused by it
+							This clause absolves us of any and all faults, customers must play at their own discretion
+							and are responsible for their own actions.
+						</p>
+						<h3>Winnings?</h3>
+						<div class="money">
+							<div class="win">
+								<div class="imagez">
+									<img src="img/roll.gif" alt="hamster">
+									<img src="img/roll.gif" alt="hamster">
+									<img src="img/roll.gif" alt="hamster">
+								</div>
+								<h4>$50 dollars</h4>
+							</div>
+							<div class="win">
+								<div class="imagez">
+									<img src="img/bite.gif" alt="bite">
+									<img src="img/bite.gif" alt="bite">
+									<img src="img/bite.gif" alt="bite">
+								</div>
+								<h4>$20 dollars</h4>
+							</div>
+							<div class="win">
+								<div class="imagez">
+									<img src="img/dance.gif" alt="dance">
+									<img src="img/dance.gif" alt="dance">
+									<img src="img/dance.gif" alt="dance">
+								</div>
+								<h4>$10 dollars</h4>
+							</div>
+							<div class="win">
+								<div class="imagez">
+									<img src="img/jiggle.gif" alt="jiggle">
+									<img src="img/jiggle.gif" alt="jiggle">
+									<img src="img/jiggle.gif" alt="jiggle">
+								</div>
+								<h4>$5 dollars</h4>
+							</div>
+							<div class="win">
+								<div class="imagez">
+									<img src="img/rc.png" alt="rc">
+									<img src="img/rc.png" alt="rc">
+									<img src="img/rc.png" alt="rc">
+								</div>
+								<h4>$1 dollar</h4>
+							</div>
+						</div>
+					</div>
+				</section>
+			</section>
+			<section class="slot">
+				<h3>Current bet $<span id="currentBet">0</span></h3>
+				<div class="reel">
+					<img id="slot1" src="img/rc.png" alt="rc">
+					<img id="slot2" src="img/jiggle.gif" alt="jiggle">
+					<img id="slot3" src="img/dance.gif" alt="dance">
+				</div>
+				<div class="controls">
+					<div class="bets" id="bets">
+						<h3>BETS </h3>
+						<button class="spend" id="one">$1</button>
+						<button class="spend" id="five">$5</button>
+						<button class="spend" id="ten">$10</button>
+						<h3>Bet Balance $<span id="balance">0</span></h3>
+					</div>
+					<div class="buttons">
+						<button id="load">LOAD</button>
+						<button id="cashout">Cashout Wins! $<span id="winnings">0</span></button>
+						<button id="spin">SPIN</button>
+					</div>
+				</div>
+			</section>
+		</main>
+		<script type="text/javascript" src="js/main.js"></script>
+	</body>
+</html>
