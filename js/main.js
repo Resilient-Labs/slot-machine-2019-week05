@@ -20,25 +20,23 @@ function randomSlot(){
 function minCheckWin(slotOne, slotTwo, slotThree){
     if (slotOne === slotTwo && slotTwo === slotThree){
         money+=50
-        document.querySelector("#moneyStatus").innerHTML = money
+        document.querySelector("#moneyStatus").innerHTML = "$" + money
         document.querySelector("h3").innerHTML=("You won!!")
-        console.log(money)
     }  else {
         money-=5
-        document.querySelector("#moneyStatus").innerHTML = money
+        document.querySelector("#moneyStatus").innerHTML = "$" + money
         document.querySelector("h3").innerHTML=("Try again..")
-        console.log(money)
     }
 }
 
 function maxCheckWin(slotOne, slotTwo, slotThree){
     if (slotOne === slotTwo && slotTwo === slotThree){
         money+=500
-        document.querySelector("#moneyStatus").innerHTML = money
+        document.querySelector("#moneyStatus").innerHTML = "$" + money
         document.querySelector("h3").innerHTML=("You won!!")
-    }  else {
+    } else {
         money-=50
-        document.querySelector("#moneyStatus").innerHTML = money
+        document.querySelector("#moneyStatus").innerHTML = "$" + money
         document.querySelector("h3").innerHTML=("Try again..")
     }
 }
