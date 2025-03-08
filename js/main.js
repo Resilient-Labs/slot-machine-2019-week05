@@ -5,15 +5,15 @@ let money = 500
 
 function randomSlot(){
     let randomNumber = Math.random()
-    let slotReel="apple"
+    let slotReel= "🍎 apple"
     if(randomNumber <.20){
-        slotReel="orange"
+        slotReel="🍊 orange"
      } else if (randomNumber <.40){
-        slotReel="banana"
+        slotReel="🍌 banana"
       } else if (randomNumber <.60){
-         slotReel="grape"
+         slotReel="🍇 grape"
       } else if (randomNumber <.80){
-         slotReel="blueberry"
+         slotReel="🫐 blueberry"
     } return slotReel
 }
 
@@ -60,11 +60,6 @@ function maxPlayerBet(){
     let results = `You got ${slotOne}, ${slotTwo}, and ${slotThree}`
     document.querySelector("h4").innerHTML = results
 }
-
-
-
-
-
 
 /* Pseudo Code w/ Leon
 
@@ -114,4 +109,4 @@ if interested in doing something but not sure how -> codepen and search up
 to-do list;
 - add something to list
 - clear list
-- remove item from list
+- remove item from list */
