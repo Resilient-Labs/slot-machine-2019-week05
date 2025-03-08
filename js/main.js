@@ -17,6 +17,24 @@ function randomSlot(){
     } return slotReel
 }
 
+function minPlayerBet(){
+    let slotOne = randomSlot()
+    let slotTwo = randomSlot()
+    let slotThree = randomSlot()
+    minCheckWin(slotOne, slotTwo, slotThree)
+    let results = `You got ${slotOne}, ${slotTwo}, and ${slotThree}`
+    document.querySelector("h4").innerHTML = results
+}
+
+function maxPlayerBet(){
+    let slotOne = randomSlot()
+    let slotTwo = randomSlot()
+    let slotThree = randomSlot()
+    maxCheckWin(slotOne, slotTwo, slotThree)
+    let results = `You got ${slotOne}, ${slotTwo}, and ${slotThree}`
+    document.querySelector("h4").innerHTML = results
+}
+
 function minCheckWin(slotOne, slotTwo, slotThree){
     if (slotOne === slotTwo && slotTwo === slotThree){
         money+=50
@@ -39,22 +57,4 @@ function maxCheckWin(slotOne, slotTwo, slotThree){
         document.querySelector("#moneyStatus").innerHTML = "$" + money
         document.querySelector("h3").innerHTML=("Try again..")
     }
-}
-
-function minPlayerBet(){
-    let slotOne = randomSlot()
-    let slotTwo = randomSlot()
-    let slotThree = randomSlot()
-    minCheckWin(slotOne, slotTwo, slotThree)
-    let results = `You got ${slotOne}, ${slotTwo}, and ${slotThree}`
-    document.querySelector("h4").innerHTML = results
-}
-
-function maxPlayerBet(){
-    let slotOne = randomSlot()
-    let slotTwo = randomSlot()
-    let slotThree = randomSlot()
-    maxCheckWin(slotOne, slotTwo, slotThree)
-    let results = `You got ${slotOne}, ${slotTwo}, and ${slotThree}`
-    document.querySelector("h4").innerHTML = results
 }
