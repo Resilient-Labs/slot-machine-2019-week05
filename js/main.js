@@ -5,15 +5,15 @@ let money = 500
 
 function randomSlot(){
     let randomNumber = Math.random()
-    let slotReel= "🍎 apple"
+    let slotReel= "🍎"
     if(randomNumber <.20){
-        slotReel="🍊 orange"
+        slotReel="🍊"
      } else if (randomNumber <.40){
-        slotReel="🍌 banana"
+        slotReel="🍌"
       } else if (randomNumber <.60){
-         slotReel="🍇 grape"
+         slotReel="🍇"
       } else if (randomNumber <.80){
-         slotReel="🫐 blueberry"
+         slotReel="🫐"
     } return slotReel
 }
 
