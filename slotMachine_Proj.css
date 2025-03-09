@@ -1,0 +1,37 @@
+*{box-sizing: border-box
+} 
+
+html, body{
+    height: 100%;
+}
+
+body{
+ background: linear-gradient(45deg, purple 5%, rgb(95, 109, 232)95% );
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+
+.placeBet{
+color:chartreuse;
+font-family: fantasy;
+}
+
+.allSlots{
+border: 5px solid white;
+display: flex;
+justify-content: space-between;
+padding: 75%;
+width: 300px;
+height: 560px;
+flex-direction:row;
+overflow: hidden; 
+}
+.onTheReel_Left, .onTheReel_MiddleL, .onTheReel_MiddleR, .onTheReel_Right{
+    border: 5px solid white;
+}
+
+.placeBet, button{
+    font-family: fantasy;
+    font-size: 20px;
+}
