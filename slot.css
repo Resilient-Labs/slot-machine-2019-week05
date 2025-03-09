@@ -1,0 +1,48 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #ffe6f2; 
+    color: #800080; 
+    padding: 20px;
+}
+
+h1 {
+    color: #ff66b2; 
+}
+
+#slot-machine {
+    display: flex;
+    justify-content: center;
+    gap: 15px; 
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 5px solid #ff66b2;
+    border-radius: 15px;
+    width: 200px;
+}
+
+.reel {
+    font-size: 50px;
+    background-color: #ffb3d9; 
+    border: 3px solid #ff66b2;
+    padding: 15px;
+    border-radius: 10px;
+    width: 60px;
+    text-align: center;
+}
+
+button {
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+button:hover {
+    background-color: #ff3385;
+}
+
