@@ -36,6 +36,7 @@ const barSym = 3;
 const jackPotSym = 4;
 
 //----- Define the symbols and their score values -----
+//-----ChatGPT helped define the symbols -------
 const symbols = [
     { name: "sonic", src: "img/Sonic.webp", value: 1},
     { name: "tails", src: "img/tails.webp", value: 1},
@@ -44,6 +45,7 @@ const symbols = [
     { name: "jackpot", src: "img/Jackpot.webp", value: 3}
 ];
 //---- Load the images for the symbols -----
+//---- ChatGPT helped with this block -----
 const preloadImg = [];
 symbols.forEach(symbol => {
     const img = new Image();
@@ -52,10 +54,12 @@ symbols.forEach(symbol => {
 
 });
 //---- Random Number Generation -----
+//---ChatGPT helped with loading images in the right place----
 function getRandomSymbol(){
     return preloadImg[Math.floor(Math.random() * preloadImg.length)];
 }
 //---- Imitate a delay in the 'spin' of the slots ----
+//---- ChatGPT helped with the setTimeout ----
 function spinner(reel, delay, callback){
     const img = reel.querySelector("img");
     img.src="";
@@ -164,6 +168,7 @@ function doMath(){
     }
 }
 //---- Get and display results of a spin to the player if a win ----
+//---- ChatGPT helped with the 'bet' system -----
 function checkResults(results, bet){
     console.log("spin results:", results.map(s => s.name));
 
