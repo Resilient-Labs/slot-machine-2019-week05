@@ -1,24 +1,29 @@
-# 🎰 Week05 Bootcamp2019 Project: Slot Machine
+# 🎰 Slot Machine
+A fun and interactive slot machine game that simulates the classic casino experience in the browser.  
+It was built to strengthen my front-end skills and showcase clean, organized game logic.
 
-### Goal: Build a Simple Slot Machine
 
-Build a simple slot machine with minimum 5 items per reel and 3 reels - user should be able to bet min or max and have their total update
+## How It's Made:
 
-### How to submit your code for review:
+**Tech used:** HTML, CSS, JavaScript
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+The game is made up of three spinning reels that display randomized symbols each time the player clicks spin.  
+JavaScript handles the logic for randomizing symbols, calculating wins or losses, and updating the player's credit balance.  
+CSS brings it to life with animations, colors, and responsive layout, while HTML forms the basic structure of the game interface.
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## Optimizations
+
+I refactored the spin logic to be modular and reusable, making it easier to add more reels or symbols in the future.  
+I also separated the UI updates from the core game logic to improve readability and maintainability.  
+
+## Lessons Learned
+
+This project helped me deepen my understanding of DOM manipulation and game loop logic.  
+I also learned the importance of keeping UI logic and core logic separate, and how even simple animations can make an interface feel more polished and fun.
+
+## Examples
+Take a look at a few other projects I’ve built:
+
+**Portfolio Website:** https://github.com/abdirxhmxn/portfolio  
+**To-Do App:** [https://github.com/abdirxhmxn/todo-app](https://github.com/abdirxhmxn/Todo-List-Project)  
+
