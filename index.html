@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&family=Cossette+Titre:wght@400;700&family=Epunda+Sans:ital,wght@0,300..900;1,300..900&family=IM+Fell+DW+Pica:ital@0;1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mountains+of+Christmas:wght@400;700&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+NKo&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+    <title>Slot Machine</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main>
+    <h1><img src="css/key.png" width="100px"> Other Mother's Slot Machine <img src="css/key1.png" width="100px"></h1>
+    <div class="content">
+    <img class="background" src="css/background.png" style="display: none;">
+    <p>How to Use:</p>
+    <ol>
+        <li>You start off with 1000 button eyes</li>
+        <li>You can bid either 5 or 50 buttons; choose one, then spin!</li>
+        <span>(You can change your bidding mid game - if your feeling lucky!)</span>
+        <li>Get 3  of the same ghost children's eyes in a row you win!</li>
+        <li>If you win, you get 5x more buttons</li>
+    </ol>
+
+    <div id="slots" class="slots">
+        <div class="slot1" id="slot1"></div>
+        <div class="slot2" id="slot2"></div>
+        <div class="slot3" id="slot3"></div>
+    </div>
+    <p class="wallet">Buttons Collected :<span id="wallet"></span></p>
+    <div class="bottomOfPage">
+        <button class="min" id="min">Min Bet 5 Buttons</button>
+        <button class="max" id="max">Max Bet 50 Buttons</button>
+        <button id="spinButton">Spin!</button>
+    </div>
+    </div>
+    <section class="result" id="result"></section>
+    <script type="text/javascript" src="js/main.js"></script>
+</main>
+</body>
+</html>
