@@ -1,0 +1,345 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.big-container {
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    background: rgb(46, 46, 46);
+    width:60%;
+    min-height:100vh;
+}
+
+.intro {
+    height:30%;
+    background:black;
+    width:100%;
+}
+
+.header {
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background:radial-gradient(
+                                white 25%,
+                                orange 75%,
+                                black 100%);
+
+    border:5px solid black;
+    border-bottom:10px solid black;
+    border-radius:20px;
+}
+
+h1 {
+    font-family: 'Arbutus', 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: orangered;
+    letter-spacing: 4px;
+    text-shadow: 1px 1px 2px black;
+    font-size: 2rem;
+}
+
+.message-board {
+    width:100%;
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 3px solid black;
+}
+
+.message-container {
+    width:33%;
+    background:radial-gradient(rgb(118, 30, 30) 80%, black);
+    border: 2px solid black;
+    border-bottom:5px solid black;
+    padding:3% 0%;
+    display: flex;
+    justify-content: center;
+
+}
+
+.message-container:first-of-type div {
+    flex:2
+}
+
+.t-info {
+    flex:2;
+    background: rgb(161, 14, 14);
+    margin:5px 3px;
+    border:2px dashed rgb(109, 27, 27);
+    border-radius:5px;
+
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(236, 55, 55);
+    font-size:16px;
+}
+
+.totle {
+    flex:1;
+    display: flex;
+    padding:3px;
+}
+
+#total1, #total2 {
+    background:linear-gradient(90deg,
+                            black,
+                            /* black 20%, */
+                            rgb(165, 0, 0) 30%,
+                            rgb(165, 0, 0) 50%,
+                            rgb(165, 0, 0) 70%,
+                            /* black 80%, */
+                            black);
+    height:100%;
+    width:50%;
+    text-align: center; 
+    display:inline-block;
+    
+    font-size:4rem;
+    color:gold;
+    font-family: 'Bitcount Prop Single',monospace;
+}
+
+.message-container:nth-of-type(2) {
+    display:flex;
+    gap:1%;
+}
+
+.message-container:nth-of-type(2) div{
+    flex:1
+}
+
+.instructions {
+    flex:2;
+    font-size: .8rem;
+    border-right:2px dashed rgb(236, 55, 55);
+    border-left:1px dashed rgb(153, 37, 37);
+    border-bottom:1px dashed rgb(153, 37, 37);
+    border-radius:5px;
+    text-align:right;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(236, 55, 55);
+    padding-right:2px;
+}
+
+.typer {
+    flex:2;
+}
+
+input[type="number"] {
+    height:92%;
+    text-align:center;
+    font-size: 2rem;
+    background:radial-gradient(rgb(113, 1, 1) 30%,
+                            black 100%);
+    width:100%;
+    color:gold;
+    font-family: 'Bitcount Prop Single',monospace;
+}
+
+.message {
+    width:80%;
+    max-width: 400px;
+    max-height: 160px;
+    height:100%;
+    border-radius: 15px;
+    border-style: 2px groove black;
+    text-align: center;
+}
+
+.gradient-pattern {
+  animation: gradient 4s ease infinite;
+  background-image: linear-gradient(135deg, rgb(0, 117, 0), rgb(0, 41, 12));
+  background-size: 400% 400%;
+}
+
+@keyframes gradient {
+  0% {
+    background-position: 51% 0%;
+  }
+  50% {
+    background-position: 50% 100%;
+  }
+  100% {
+    background-position: 51% 0%;
+  }
+}
+
+/* found this css animation by Geoff Graham on the css guides: https://css-tricks.com/a-complete-guide-to-css-gradients/#h-tricks */
+
+h4 {
+    font-family: 'Kode Mono',monospace;
+    color:gold;
+    text-transform: uppercase;
+    font-size:20px;
+}
+
+.game {
+    height:70%;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+}
+
+.start {
+    width:100%;
+    height:20%;
+    background: linear-gradient(gray, rgb(46, 46, 46));
+    display: flex;
+    justify-content: center;
+    border-bottom: 3px solid black;
+}
+
+.start div {
+    height:100%;
+    padding:15px;
+    background: radial-gradient(rgb(118, 30, 30) 70%, black);
+    border-bottom: 5px solid black;
+    border-left:7px solid black;
+    border-right:7px solid black;
+}
+
+#begin {
+    border-radius: 100%;
+    height:100px;
+    width:100px;
+    background: radial-gradient(gold,black);
+}
+
+.slots {
+    width:100%;
+    height:80%;
+    background: rgb(46, 46, 46);
+    display:flex;
+    justify-content: space-around;
+    gap:3%;
+}
+
+.slot {
+    width:30%;
+    height:100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding:4px;
+}
+
+#slot1, #slot2, #slot3 {
+    min-height:400px;
+    max-height:400px;
+    width:100%;
+    max-width:300px;
+    border:5px ridge black;
+    border-start-end-radius: 1em 2em;
+}
+
+.buttons {
+    width:100%;
+    background: linear-gradient( rgb(46, 46, 46),gray);
+    display:flex;
+    justify-content: space-around;
+    border-top: 3px solid black;;
+}
+
+.buttons button {
+    height: 100px;
+    width:100px;
+    border-radius: 100%;
+}
+
+.red1 {
+    background: url('assets/StockCake-Cowboy\ Sunset\ Silhouette_1757728561.jpg');
+    background-size: cover;
+    background-position: 0 50%;
+}
+
+.red2 {
+    background: url('assets/StockCake-Cowboy\ Sunset\ Silhouette_1757728561.jpg');
+    background-size: cover;
+    background-position: 60% 50%;
+    background-repeat: no-repeat;
+}
+
+.red3 {
+    background: url('assets/StockCake-Cowboy\ Sunset\ Silhouette_1757728561.jpg');
+    background-size: cover;
+    background-position: 90% 50%;
+}
+
+.blue1 {
+    background: url('assets/StockCake-Sunset\ Cowgirl\ Action_1757767258.jpg');
+    background-size: 300% 100%;
+    /* background-position: 60% 20%; */
+    background-repeat: none;
+}
+
+.blue2 {
+    background: url('assets/StockCake-Sunset\ Cowgirl\ Action_1757767258.jpg');
+    background-size: 300% 100%;
+    background-position: 50% 35%;
+    background-repeat: no-repeat;
+}
+
+.blue3 {
+    background: url('assets/StockCake-Sunset\ Cowgirl\ Action_1757767258.jpg');
+    background-size: 300% 100%;
+    background-position: 100% 40%;
+    background-repeat: no-repeat;
+}
+
+.green1 {
+    background: url('assets/StockCake-Death\ Rides\ West_1757768496.jpg');
+    object-fit: cover;
+    background-position: 0 40%;
+    background-repeat: no-repeat;
+}
+
+.green2 {
+    background: url('assets/StockCake-Death\ Rides\ West_1757768496.jpg');
+    object-fit: cover;
+    background-position: 25% 40%;
+    background-repeat: no-repeat;
+}
+
+.green3 {
+    background: url('assets/StockCake-Death\ Rides\ West_1757768496.jpg');
+    object-fit: cover;
+    background-position: 50% 40%;
+    background-repeat: no-repeat;
+}
+
+.cosmic {
+    background: url('assets/StockCake-Cosmic\ Rodeo\ Lasso_1757771173.jpg');
+    background-size:100% 100%;
+    /* background-position: 50% 60%; */
+    background-repeat: no-repeat;
+}
+
+.cactus {
+    background: url('assets/StockCake-Australian\ Outback\ Stockman_1757768509.jpg');
+    background-size: 300% 100%;
+    background-position: 12% 40%;
+    background-repeat: no-repeat;
+}
+
+.cactus2 {
+    background: url('assets/StockCake-Australian\ Outback\ Stockman_1757768509.jpg');
+    background-size: 300% 100%;
+    background-position: 65% 40%;
+    background-repeat: no-repeat;
+}
+
+.cactus3 {
+    background: url('assets/StockCake-Australian\ Outback\ Stockman_1757768509.jpg');
+    background-size: 300% 100%;
+    background-position: 80% 40%;
+    background-repeat: no-repeat;
+}
