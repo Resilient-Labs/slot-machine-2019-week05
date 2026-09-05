@@ -1,3 +1,12 @@
+*{
+    box-sizing: border-box;  
+}
+
+h1, p, h2, h3 {
+    color: white;
+    text-align: center;
+}
+
 .reelContainer {
     border: 2px solid black;
     display: flex;
@@ -6,10 +15,47 @@
     height: 210px;
     justify-content: center;
     align-items: center;
-    
+    background: white;  
 }
 
 .slotMachine {
     display: flex;
     justify-content: center;
 }
+
+body {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("../img/nightsky.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
+}
+
+.buttonContainer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-family: "Montserrat", sans-serif;
+}
+
+#status {
+    font-family: "Bungee", sans-serif;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 25px;
+}
+
+h1,
+h2 {
+    font-family: "Bungee", sans-serif;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
