@@ -1,0 +1,53 @@
+*{border-box: box-sizing;}
+body{
+  display: flex;
+   flex-direction:column;
+                  justify-content: center;
+                align-items: center;
+  
+}
+
+.reels{display: flex;
+       flex-direction:row;
+       width:80%;
+    padding-top: 0;
+      }
+
+
+.slotMachineBox{ display: flex;
+                  flex-direction:column;
+                  justify-content: center;
+                align-items: center;
+                
+  border: 2px solid black;
+  height: 500px;
+  width: 800px;}
+
+
+.bet-credits span{text-align: center;
+  font-weight: bold;
+                   font-size:35px;
+  margin-bottom:180px;
+}
+
+.reel1, .reel2, .reel3{display: flex;
+                       flex-direction: row;
+                       justify-content: center;
+                       align-items: center;
+  border: 1px solid black;
+  height: 200px;
+  width: 200px;}
+
+img{ height: 170px;
+  width: 170px;
+}
+
+.buttons{ padding-top: 20px;
+        
+          }
+
+.displayMessage{ font-size: 30px;
+  color: red;
+  text-align: center;
+  
+}
