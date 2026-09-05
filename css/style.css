@@ -16,6 +16,7 @@ h1, p, h2, h3 {
     justify-content: center;
     align-items: center;
     background: white;  
+    font-size: 4rem;
 }
 
 .slotMachine {
@@ -44,7 +45,7 @@ body {
 #status {
     font-family: "Bungee", sans-serif;
     color: white;
-    font-size: 2.5rem;
+    font-size: 2rem;
     font-weight: bold;
     text-align: center;
     margin-top: 25px;
@@ -59,3 +60,20 @@ body {
     font-family: "Montserrat", sans-serif;
 }
 
+.gameContainer {
+    background-color: rgba(0, 0, 0, 0.6);
+
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px;
+
+    border-radius: 10px;
+}
+
+h1{
+    font-size: 3rem;
+}
+
+h2{
+    font-size: 2rem;
+}
