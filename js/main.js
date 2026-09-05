@@ -3,86 +3,83 @@ document.querySelector('#lowBet').addEventListener('click', playerBetsLow)
 document.querySelector('#highBet').addEventListener('click', playerBetsHigh)
 
 let playerScore = 1000;
-let bet = 5;
+let bet = 0;
 
-let reelItems = [
+let reelItems =
 	["🦩", "🦅", "🦉", "🦜", "🦤"]
-]
-
-//FIND the balance element from the HTML
-document.querySelector('#balance')
 
 
-//FIND the three reel containers
-document.querySelector('.reelConainer')
+let balanceDisplay = document.querySelector('#balance')
+
+let statusDisplay = document.querySelector('#status')
+
+let reelContainers = document.querySelectorAll('.reelContainer')
+
+function displayCompleteMessage(message) {
+    statusDisplay.textContent = message
+}
 
 
-//WHEN user clicks Bet $5 button then SET current bet to 5
+function playerBetsLow() {
+    bet = 5
+    displayCompleteMessage("Current bet: $5")
+}
 
-//DISPLAY message: "Current bet: $5"
+function playerBetsHigh() {
+    bet = 50
+    displayCompleteMessage("Current bet: $50")
+}
 
+function getRandomBird() {
+    let randomNumber = Math.floor(Math.random() * reelItems.length)
 
-//WHEN user clicks Bet $50 button, SET current bet to 50
+    return reelItems[randomNumber]
+}
 
-//DISPLAY message: "Current bet: $50"
+function playerSpinsSlot() {
+    if (bet === 0){
+        displayCompleteMessage("Place a bet before spinning!")
+        return
+    }
 
+    if (playerScore < bet) {
+        displayCompleteMessage("You don't have enough money!")
+        return
+    }
 
-//WHEN user clicks Spin button
+    playerScore = playerScore - bet
 
-//CHECK if balance is enough to make the current bet
+    let bird1 = getRandomBird()
 
-//IF balance is less than current bet, DISPLAY "You don't have enough money!" then stop the spin
+    let bird2 = getRandomBird()
 
-//OTHERWISE
+    let bird3 = getRandomBird()
 
-//-SUBTRACT current bet from balance
+    reelContainers[0].textContent = bird1
+    reelContainers[1].textContent = bird2
+    reelContainers[2].textContent = bird3
 
-//-RANDOMLY choose one bird for reel 1
+    if (bird1 === bird2 && bird2 === bird3) {
+        let winnings = bet * 10 
+        playerScore += winnings
+        displayCompleteMessage("JACKPOT!")
+    } else if (bird1 === bird2 || bird2 === bird3 || bird1 === bird3) {
+        let winnings = bet * 2
+        playerScore += winnings
+        displayCompleteMessage("Two birds matched!")
+    } else {
+        displayCompleteMessage("No match. Try again!")
+    }
 
-//-RANDOMLY choose one bird for reel 2
+    balanceDisplay.innerText = `Balance: $${playerScore}`
 
-//-RANDOMLY choose one bird for reel 3
+    if (playerScore <= 0) {
+        displayCompleteMessage("Game Over!")
+        document.querySelector('#spin').disabled = true 
 
-//-DISPLAY the three randomly selected birds
+    console.log(bird1, bird2, bird3)
+}
 
-//-CHECK the results//
+bet = 0
 
-
-//IF reel 1 equals reel 2
-//AND reel 2 equals reel 3
-
-//PLAYER gets jackpot
-
-//CALCULATE winnings
-
-//ADD winnings to balance
-
-//DISPLAY:"JACKPOT!"
-
-//ELSE IF any two reels match
-
-//PLAYER gets smaller prize
-
-//CALCULATE winnings
-
-//ADD winnings to balance
-
-//DISPLAY: "Two birds matched!"
-
-
-//ELSE PLAYER loses current bet
-
-//DISPLAY:"No match. Try again!"
-
-
-//UPDATE balance displayed on screen
-
-
-//CHECK if balance equals 0
-
-//IF balance equals 0
-    //DISPLAY:"Game Over!"
-
-//DISABLE Spin button
-
-
+}
