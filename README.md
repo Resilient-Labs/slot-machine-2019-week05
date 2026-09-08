@@ -2,23 +2,18 @@
 
 ### Goal: Build a Simple Slot Machine
 
-Build a simple slot machine with minimum 5 items per reel and 3 reels - user should be able to bet min or max and have their total update
+Build a simple slot machine with minimum 5 items per reel and 3 reels - user should be able to bet min or max and have their total update.
 
-### How to submit your code for review:
+---
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+### 🎨 Implementation Details
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+* **Theme & UI:** Custom purple aesthetic design.
+* **Reel Items (5):** Heart (💜), Star (⭐), Diamond (💎), Crown (👑), and Seven (7️⃣).
+* **Bet Controls:** Bet Min ($1) and Bet Max ($10) controls that update user balance in clean whole-number amounts.
+* **Project Structure:** 
+  * `index.html` — Layout & UI elements
+  * `styles.css` — Custom styling & animations
+  * `stuff.js` — Core game logic & state management
+
+---
