@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purple Slot Machine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="slot-machine">
+    <div class="header">
+      <h1>SLOT MACHINE</h1>
+    </div>
+
+    <div class="balance-container">
+      <div class="stat-box">
+        <span class="label">BALANCE</span>
+        <span id="balance-amount">$50</span>
+      </div>
+      <div class="stat-box">
+        <span class="label">BET</span>
+        <span id="bet-amount">$1</span>
+      </div>
+    </div>
+
+    <div class="reels-container">
+      <div class="reel" id="reel1">💜</div>
+      <div class="reel" id="reel2">⭐</div>
+      <div class="reel" id="reel3">💎</div>
+    </div>
+
+    <div class="bet-controls">
+      <button id="bet-min-btn" class="bet-action-btn active">BET MIN ($1)</button>
+      <button id="bet-max-btn" class="bet-action-btn">BET MAX ($10)</button>
+    </div>
+
+    <div id="status-message" class="status">Select Min/Max bet and SPIN!</div>
+
+    <button id="spin-btn">SPIN</button>
+  </div>
+
+  <script src="stuff.js"></script>
+</body>
+</html>
