@@ -1,0 +1,62 @@
+/* Box Model Hack */
+* {
+  box-sizing: border-box;
+}
+
+/* Clear fix hack */
+.clearfix:after {
+     content: ".";
+     display: block;
+     clear: both;
+     visibility: hidden;
+     line-height: 0;
+     height: 0;
+}
+
+.clear {
+	clear: both;
+}
+
+/******************************************
+/* BASE STYLES
+/*******************************************/
+
+body {
+  background: lightsalmon;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+h1{
+  color: aliceblue;
+  font-size: 50px;
+}
+
+.displayFunds, .displayBet{
+  border: 2px solid aliceblue;
+  text-align: center;
+}
+
+.reel1, .reel2, .reel3{
+  border: 2px dotted aliceblue;
+  height: 150px;
+  width: 150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 100px;
+}
+
+.slots{
+  display: flex;
+  flex-direction: row;
+}
+
+button{
+  background-color: peachpuff;
+  border: 2px solid peachpuff;
+  padding: 10px;
+  color: aliceblue;
+  font-size: 25px;
+}
