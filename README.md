@@ -1,24 +1,54 @@
-# 🎰 Week05 Bootcamp2019 Project: Slot Machine
+# Slot Machine
 
-### Goal: Build a Simple Slot Machine
+This project simulates a classic slot machine experience with 3 reels, each containing 5 possible symbols. 
+Users can place a bet, spin the reels, and try to land a jackpot by matching all three reels.
 
-Build a simple slot machine with minimum 5 items per reel and 3 reels - user should be able to bet min or max and have their total update
+- Full Website: https://slot-machine-omega-sepia.vercel.app/
+- This is how it looks like:
+![Slot Machine](/img/slot_machine.jpeg)
+![You Lost](/img/youlost.jpeg)
+![Jackpot](img/jackpot.jpeg)
 
-### How to submit your code for review:
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+### How it is made:
+#### Tech Used:HTML,CSS and JavaScript
 
-Example:
+
+## Getting Started
+
+1. Clone this repository
+```bash
+   git clone https://github.com/sabrinalindev/slot-machine.git
 ```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+2. Open `index.html` in your browser
+
+## How to Play
+
+1. Enter the amount you'd like to bet
+2. Click the "Spin" button
+3. Each of the 3 reels will randomly land on one of 5 symbols:
+
+   ❤️ 🍒 🍋 🍊 🍇
+
+4. If all 3 reels match the same symbols, JACKPOT!!
+
+## Features
+
+- 3 reels × 5 unique symbols (❤️ 🍒 🍋 🍊 🍇)
+- Randomized spin outcomes
+- Jackpot detection when all 3 reels match
+- Responsive design
+
+### Why this stack is chosen:
+
+- **JavaScript**:
+  — keeps the codebase lightweight and easy to understand.
+- **HTML/CSS**: Simple, fast to load, and perfect for a browser-based game with minimal dependencies.
+
+## Optimizations：
+
+- Add a spinning animation to each reel to better mimic the visual motion of a real slot machine
+- Display a celebratory message or animation (e.g. "JACKPOT!") when all three reels match
+- Add sound effects for spinning and winning to enhance the overall experience
+- Improve the overall visual design to look more authentic to a real slot machine (lights, borders, casino-style styling)
+
