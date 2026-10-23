@@ -2,6 +2,8 @@
 
 A slot machine that starts you with $1000 of house money. MIN bets $5, MAX bets $50, three emoji reels spin, and three of a kind pays your bet times 1000. Generous? Absurdly. Fun? Yes.
 
+**Live site:** https://slot-machine-2019-week05-coral.vercel.app
+
 ![Slot Machine screenshot](screenshot.jpg)
 
 ## How the code works
