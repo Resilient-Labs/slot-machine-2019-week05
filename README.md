@@ -1,6 +1,7 @@
 ## Sonic the Hedgehog Slot Machine
 A fun, Sonic-themed slot machine game built using HTML, CSS, and JavaScript. Spin the 3 reels, manage your balance, and test your luck to hit the jackpot.
-
+## Live Demo
+https://camerondcrawley.github.io/slot-machine-/
 ## Features
 Starting Balance: Begin with $1,000 in your wallet to start playing immediately.
 
