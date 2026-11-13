@@ -24,6 +24,7 @@ A slot machine game. Select your bet from 5 to 50 credits. Once you hit BET the 
 
 
 ## Screenshots and Demo
+Live link: https://alphabetslots.netlify.app/
 
 ### Application Interface
 
