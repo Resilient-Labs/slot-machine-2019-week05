@@ -16,10 +16,10 @@ An interactive, escape-room-styled slot machine basic web application. This proj
 
 ## View on website: 
 
-https://murdermysteryslotmachine.netlify.app/
+https://murdermysteryslotmachine.netlify.app 
 
 
-##  How to Run Locally
+##  How to Run Locally: 
 
 Because this is a vanilla front-end application, no build tools or package managers are required.
 
