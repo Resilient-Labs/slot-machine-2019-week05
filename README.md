@@ -3,6 +3,9 @@ A browser-based slot machine game with a fitness twist. Place your bet, spin the
 
 ![Game](assets/homescreen.png)
 
+## live Demo
+🔗 Live demo: [Play Game](https://clauya.github.io/slot-machine-2026-week05/)
+
 ## Features
 - Three-reel slot machine with animated spins
 - Wallet that tracks your balance after every spin
@@ -38,7 +41,5 @@ No build step or dependencies needed.
 - Save the wallet balance with localStorage
 - Spin history and stats
 
-## live Demo
 
-🔗 Live demo: [Play Game](https://clauya.github.io/slot-machine-2026-week05/)
 
