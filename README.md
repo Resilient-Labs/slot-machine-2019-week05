@@ -40,5 +40,5 @@ No build step or dependencies needed.
 
 ## live Demo
 
-🔗 Live demo: [https://clauya.github.io/slot-machine-2026-week05/]
+🔗 Live demo: [Play Game](https://clauya.github.io/slot-machine-2026-week05/)
 
