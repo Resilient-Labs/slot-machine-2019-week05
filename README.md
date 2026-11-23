@@ -2,6 +2,10 @@
 A fun, interactive slot machine game built with HTML, CSS, and JavaScript. Test your luck, place your bets, and see if you can hit the jackpot!
 <img width="2008" height="641" alt="Screenshot 2026-11-18 at 11 00 31 PM" src="https://github.com/user-attachments/assets/022b124c-5ae9-4c77-93e0-c71b5532e390" />
 
+## Live Demo 
+**🎰 [Play Slot Machine Game](https://slot-machine-zmu0.onrender.com)**
+
+
 ## Features
 - Age-verification welcome screen
 - Three interactive slot machine reels
