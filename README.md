@@ -2,6 +2,12 @@
 
 A simple browser slot machine built with HTML, CSS, and JavaScript. Place a bet, spin three reels, and match all three to win.
 
+**Live Demo**: https://lou7776.github.io/slot-machine-2019-week05/
+
+<img width="1200" height="643" alt="Screenshot 2026-11-23 at 11 21 00 PM" src="https://github.com/user-attachments/assets/df723a8e-bdf6-4b88-bfd9-f015927f31ae" />
+
+
+
 ## How to Play
 
 1. Enter a bet between **5** and **50**.
