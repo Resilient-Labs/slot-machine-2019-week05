@@ -1,24 +1,17 @@
-# 🎰 Week05 Bootcamp2019 Project: Slot Machine
+# Slot Machine
 
-### Goal: Build a Simple Slot Machine
+A slot machine that starts you with $1000 of house money. MIN bets $5, MAX bets $50, three emoji reels spin, and three of a kind pays your bet times 1000. Generous? Absurdly. Fun? Yes.
 
-Build a simple slot machine with minimum 5 items per reel and 3 reels - user should be able to bet min or max and have their total update
+**Live site:** https://slot-machine-2019-week05-coral.vercel.app
 
-### How to submit your code for review:
+![Slot Machine screenshot](screenshot.jpg)
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+## How the code works
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+It all runs through `spin(bet)`. Click MIN or MAX and the button calls `spin(5)` or `spin(50)`. The ordering inside is the whole game, and it's the part I was most careful about: first it checks you can cover the bet, and if not you get a blunt "YOU BROKE". Otherwise it subtracts the bet, picks three random symbols from the emoji array with `Math.random()`, and writes them into the three reel elements. If all three match, your balance jumps by `bet * 1000` and the win message shows; anything else is a loss message. The money display updates dead last, every spin.
+
+Why that order matters: subtract, resolve, add, render. If the display ever updated before the math settled, the balance would drift from reality after a few rounds, and a money bug is the one bug a slot machine can't have. Keeping all the state transitions in one function instead of scattered across handlers is what makes that ordering enforceable.
+
+The hardest part was keeping the money honest. Simple arithmetic, but the sequence has to be exact or the whole thing quietly lies to the player.
+
+Built with HTML, CSS, and vanilla JavaScript. My code is on the `answer` branch.
