@@ -1,24 +1,45 @@
-# 🎰 Week05 Bootcamp2019 Project: Slot Machine
+# 🎰 Fit Spin
+A browser-based slot machine game with a fitness twist. Place your bet, spin the three reels, and see if you win. Built with HTML, CSS, and JavaScript.
 
-### Goal: Build a Simple Slot Machine
+![Game](assets/homescreen.png)
 
-Build a simple slot machine with minimum 5 items per reel and 3 reels - user should be able to bet min or max and have their total update
+## live Demo
+🔗 Live demo: [Play Game](https://clauya.github.io/slot-machine-2026-week05/)
 
-### How to submit your code for review:
+## Features
+- Three-reel slot machine with animated spins
+- Wallet that tracks your balance after every spin
+- Adjustable bet amount, with quick Minimum and Maximum buttons
+- Result messages after each spin (win or lose)
+- Clean, responsive layout
 
-- Fork and clone this repo
-- Create a new branch called answer
-- Checkout answer branch
-- Push to your fork
-- Issue a pull request
-- Your pull request description should contain the following:
-  - (1 to 5 no 3) I completed the challenge
-  - (1 to 5 no 3) I feel good about my code
-  - Anything specific on which you want feedback!
+## Technologies Used
+- HTML5 for the game structure and semantic layout
+- CSS3 for styling, layout, and reel animations
+- normalize.css to keep styles consistent across browsers
+- JavaScript (vanilla) for game logic: spinning, bet validation, wallet updates, and win/lose checks
+- Google Material Symbols for the spin, minimum, and maximum icons
 
-Example:
-```
-I completed the challenge: 5
-I feel good about my code: 4
-I'm not sure if my constructors are setup cleanly...
-```
+## How to Play
+- Check your balance in Your Wallet at the top.
+- Enter a bet in Bet Amount, or use the minimum/maximum icons.
+- Press the spin button.
+- If the symbols line up, you win. Your wallet updates with the result.
+
+## Getting Started
+
+No build step or dependencies needed.
+
+## What I Learned
+- Manipulating the DOM to update reels, wallet, and messages
+- Validating user input (bet limits against the wallet balance)
+- Organizing game state and logic in vanilla JavaScript
+- Using CSS to animate and style a game interface
+
+## Future Improvements
+- Different payout multipliers per symbol
+- Save the wallet balance with localStorage
+- Spin history and stats
+
+
+
