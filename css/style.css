@@ -1,0 +1,132 @@
+/******************************************
+/* CSS
+/*******************************************/
+
+/* Box Model Hack */
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+/******************************************
+/* LAYOUT
+/*******************************************/
+body {
+  padding: 40px 20px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-image:  linear-gradient(
+      rgba(230, 230, 230, 0.322)
+    ), url("../img/alexey_hulsov-chips-5009744.png");
+  background-repeat: repeat;
+  background-size: 150px 150px;
+}
+
+h1, #starting-balance, #moneybutton, .slot-machine, #output-message, .reel, button {
+  border: 2px solid goldenrod;
+}
+
+h1, #output-message{
+  margin: 0 auto 30px;
+  background-color: #070606;
+  color: gold;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+  border-color: 2px goldenrod;
+  border-radius: 5px;
+  width: min(100%, 600px);
+  text-align: center;
+
+}
+
+/* Black containers */
+#starting-balance, #moneybutton, .slot-machine {
+  width: min(100%, 600px);
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 10px;  
+  background-color: #070606;
+  color: goldenrod;
+  font-size: 30px;
+}
+
+/* Inputs and buttons */
+input, button {
+  margin: 6px;
+  padding: 12px;
+  border: 2px solid goldenrod;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+input {
+  width: min(100%, 320px);
+
+}
+
+button {
+  cursor: pointer;
+  background-color: black;
+  color: goldenrod;
+
+}
+
+/* Slot machine reels */
+.reels {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.reel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 120px;
+  border: 3px solid goldenrod;
+  border-radius: 5px;
+  font-size: 3rem;
+}
+
+#spin-button {
+  width: 150px;
+}
+
+#result {
+  min-height: 25px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.slot-machine {
+  border: 2px solid goldenrod;
+}
+
+/******************************************
+/* ADDITIONAL STYLES
+/*******************************************/
+@media (max-width: 500px) {
+  #starting-balance,
+  #moneybutton,
+  .slot-machine {
+    padding: 18px;
+  }
+
+  .reel {
+    width: 75px;
+    height: 90px;
+    font-size: 2rem;
+  }
+
+  input,
+  button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
+
+
