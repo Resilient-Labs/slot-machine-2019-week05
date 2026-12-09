@@ -4,6 +4,8 @@ A simple slot machine: place a bet, pull the lever, and see if all three reels m
 
 A small front-end exercise where everything runs in the browser — the balance is not saved anywhere, so reloading the page restarts with $1000.
 
+Live Link: https://tbrown320.github.io/slot-machine-week05/
+
 ![Screenshot of Slot Machine](Slot-machine-screenshot.png)
 
 ## What it does
